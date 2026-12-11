@@ -1,0 +1,150 @@
+/**
+ * Weather Ticker admin styles.
+ *
+ * @package SimbeWeatherTicker
+ * @license GPL-2.0-or-later GPLv2 or later
+ */
+
+.simbe-weather-wrap .simbe-weather-h2 {
+	margin-top: 2rem;
+	padding-top: 1rem;
+	border-top: 1px solid #dcdcde;
+}
+
+.simbe-weather-wrap .simbe-weather-search {
+	position: relative;
+	max-width: 480px;
+	margin: 0.5rem 0 1rem;
+}
+
+.simbe-weather-wrap .simbe-weather-search__status {
+	margin-inline-start: 0.5rem;
+	color: #646970;
+	font-style: italic;
+}
+
+.simbe-weather-wrap .simbe-weather-search__results {
+	position: relative;
+	z-index: 10;
+	margin: 4px 0 0;
+	padding: 0;
+	list-style: none;
+	max-width: 480px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.simbe-weather-wrap .simbe-weather-search__results[hidden] {
+	display: none;
+}
+
+.simbe-weather-wrap .simbe-weather-search__results button {
+	display: block;
+	width: 100%;
+	padding: 8px 12px;
+	border: 0;
+	background: transparent;
+	text-align: left;
+	cursor: pointer;
+	font-size: 14px;
+}
+
+.simbe-weather-wrap .simbe-weather-search__results button:hover,
+.simbe-weather-wrap .simbe-weather-search__results button:focus {
+	background: #f0f6fc;
+}
+
+.simbe-weather-wrap .simbe-weather-search__results .simbe-weather-result__label {
+	font-weight: 600;
+}
+
+.simbe-weather-wrap .simbe-weather-search__results .simbe-weather-result__place,
+.simbe-weather-wrap .simbe-weather-search__results .simbe-weather-result__coords {
+	display: block;
+	color: #646970;
+	font-size: 12px;
+}
+
+.simbe-weather-wrap .simbe-weather-search__results .simbe-weather-result--empty {
+	padding: 10px 12px;
+	color: #646970;
+}
+
+.simbe-weather-wrap .simbe-weather-towns {
+	max-width: 1000px;
+	margin-top: 0.5rem;
+}
+
+.simbe-weather-wrap .simbe-weather-towns th,
+.simbe-weather-wrap .simbe-weather-towns td {
+	vertical-align: middle;
+}
+
+.simbe-weather-wrap .simbe-weather-towns .simbe-weather-col-order {
+	width: 90px;
+	white-space: nowrap;
+}
+
+.simbe-weather-wrap .simbe-weather-towns .simbe-weather-move-up,
+.simbe-weather-wrap .simbe-weather-towns .simbe-weather-move-down {
+	display: inline-block;
+	margin-inline-end: 4px;
+	text-decoration: none;
+	font-size: 16px;
+	line-height: 1;
+	cursor: pointer;
+}
+
+.simbe-weather-wrap .simbe-weather-towns .simbe-weather-lat,
+.simbe-weather-wrap .simbe-weather-towns .simbe-weather-lon {
+	width: 90px;
+}
+
+.simbe-weather-wrap .simbe-weather-towns__actions {
+	display: flex;
+	gap: 0.5rem;
+	margin-top: 0.75rem;
+}
+
+.simbe-weather-wrap .simbe-weather-checkbox {
+	display: inline-block;
+	margin-inline-end: 1rem;
+}
+
+.simbe-weather-wrap .simbe-weather-refresh-form {
+	margin: 0.5rem 0 2rem;
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+	flex-wrap: wrap;
+}
+
+.simbe-weather-wrap .simbe-weather-help {
+	margin-top: 2rem;
+	padding-top: 1rem;
+	border-top: 1px solid #dcdcde;
+}
+
+.simbe-weather-wrap .simbe-weather-shortcodes__label {
+	width: 260px;
+	font-weight: 600;
+}
+
+.simbe-weather-wrap .simbe-weather-shortcodes code {
+	white-space: nowrap;
+}
+
+.simbe-weather-wrap .simbe-weather-empty-row td {
+	color: #646970;
+	font-style: italic;
+}
+
+.simbe-weather-diagnostics__log {
+	width: 100%;
+	max-width: 900px;
+	font-family: Consolas, Monaco, monospace;
+	font-size: 12px;
+	white-space: pre;
+}
